@@ -20,6 +20,6 @@ function entrar() {
     }
 }
 
-function logar() {
-    window.location.href = '../tela-inicial/tela-inicial.html'
+  function logar() {
+    window.location.href = './mural.html'
 }
