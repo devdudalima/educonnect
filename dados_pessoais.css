@@ -1,0 +1,77 @@
+/* ==========================================================
+   DADOS_PESSOAIS.CSS — só o que é exclusivo da tela de Dados Pessoais.
+   (painel, cartões, ícones, cores e botão principal estão no base.css)
+   ========================================================== */
+
+
+/* ---------- PAINEL: link e botão extras ---------- */
+/* Link "Voltar ao perfil" no topo do painel */
+.link-voltar,
+.link-voltar:hover {
+  display: block;
+  margin-bottom: 1.5rem;
+  text-align: left;
+  text-decoration: none;
+  font-size: 0.875em;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Botão "Alterar foto" */
+.botao-foto {
+  margin-top: 1.5rem;
+  padding-inline: 1rem;
+  border-radius: 50rem;
+  font-weight: 600;
+}
+
+
+/* ---------- CABEÇALHO DA PÁGINA ---------- */
+/* Trilha "Perfil / Dados Pessoais" */
+.breadcrumb {
+  margin-bottom: 0.5rem;
+  font-size: 0.875em;
+}
+.breadcrumb a {
+  color: var(--bs-primary);
+  text-decoration: none;
+}
+
+/* Caixa verde "Dados salvos com sucesso!" */
+.aviso { border-radius: var(--bs-border-radius-xl); }
+
+
+/* ---------- SEÇÕES DO FORMULÁRIO ---------- */
+/* Título da seção: quadradinho de ícone + texto */
+.titulo-secao {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.titulo-secao--colado { margin-bottom: 0.25rem; }   /* quando há um textinho de ajuda logo abaixo */
+
+/* Texto acima de cada campo */
+.rotulo {
+  font-size: 0.875em;
+  font-weight: 600;
+}
+
+
+/* ---------- BOTÕES DO FINAL ---------- */
+/* Cancelar + Salvar: um embaixo do outro no celular, lado a lado (à direita) no computador */
+.acoes-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+@media (min-width: 576px) {
+  .acoes-formulario { flex-direction: row; justify-content: flex-end; }
+}
+.acoes-formulario .btn {
+  padding-inline: 1.5rem;
+  border-radius: 50rem;
+}
+.acoes-formulario .btn-primary { font-weight: 600; }
