@@ -10,7 +10,8 @@
  --cor-06: #C7D2FE;
  --cor-07: #E0E7FF;
  --cor-08: #f7f7f7;
- --fonte-principal: "Arial", sans-serif;
+ --cor-09: #f1f1f1;
+ --fonte-principal: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 * {
@@ -18,8 +19,112 @@
 }
 
 body {
-    background-color: rgb(250, 250, 250);
+    background-color: var(--cor-09);
     margin: 0;
+}
+
+.menu-hamburguer {
+    background-color: white;
+    text-align: center;
+    cursor: pointer;
+}
+
+.menu-hamburguer.fora {
+    background-color: var(--cor-03);
+    color: white;
+    box-shadow: 0 0 10px #4438ca85;
+
+    position: fixed;
+    
+    right: 0;
+    margin: 5px;
+    padding: 10px 10px;
+    width: 24px;
+
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+
+    z-index: 100;
+}
+
+.menu-hamburguer.dentro {
+    display: flex;
+    justify-content: end;
+}
+
+.menu {
+
+    right: 0;
+    position: fixed;
+    width: 170px;
+    height: 100vh;
+    
+
+    background-color: white;
+    padding: 25px 10px;
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 500;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.267);
+}
+
+
+
+.menu h2 {
+    text-align: center;
+    color: #312E81;
+    padding: 0;
+    margin: 0;
+}
+
+.texto-menu {
+    margin: 5px 0 34px;
+}
+
+.subtitulo-menu {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    font-size: 0.8em;
+    font-weight: 500;
+    color: rgba(196, 151, 248, 0.747);
+}
+
+.buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.pagina-button {
+    padding: 14px;
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+.pagina-button:hover {
+    background-color: var(--cor-05);
+    color: white;
+    box-shadow: 0 0 10px #4e46e57a;
+    transform: translateY(-5px);
+
+    a , svg {
+    color: white;
+}
+}
+
+.menu a {
+    text-decoration: none;
+    color: rgb(90, 90, 90);
+}
+
+.menu svg {
+    color: rgb(90, 90, 90);
+    margin-right: 2px;
 }
 
 main , nav , #recomendacoes {
@@ -72,11 +177,11 @@ header h1{
 
 .xp {
     font-weight: 600;
-    color: #4F46E5;
+    color: var(--cor-04);
 }
 
 .xp svg{
-    color: orange;
+    color: var(--cor-00);
 }
 
 #cabecalho .input-container {
@@ -203,7 +308,7 @@ nav a:hover {
 }
 
 .img-card svg {
-    color: rgb(255, 208, 0);
+    color: var(--cor-00);
 }
 
 .img-card p {
@@ -311,7 +416,7 @@ nav a:hover {
 
 .classe.serie {
     background-color: #d4f8ec3a;
-    color: #10B981;
+    color: var(--cor-01);
 }
 
 
@@ -414,6 +519,27 @@ nav a:hover {
 
 
 @media screen and (min-width: 1150px) {
+
+    .menu {
+        display: flex;
+        left: 0;
+        width: 250px;
+    }
+
+    .menu h2 {
+        font-size: 1.9em;
+    }
+
+    .menu-hamburguer.fora {
+        margin: 16px;
+        padding: 12px;
+        left: 0;
+    }
+
+    .menu-hamburguer.dentro {
+    justify-content: start;
+    }
+
 
     #cabecalho {
         padding: 40px 100px 80px 100px;
